@@ -1,0 +1,58 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0d1220; color: #e8ecf4; font-family: "Segoe UI", system-ui, sans-serif; }
+.topbar { display: flex; align-items: baseline; gap: 18px; padding: 10px 18px 8px; background: #131a2e; border-bottom: 3px solid #f5a623; }
+.brand { font-size: 30px; font-weight: 900; letter-spacing: 1px; color: #fff; }
+.brand span { color: #f5a623; }
+.tagline { font-size: 14px; color: #9fb0cc; }
+.seedchip { margin-left: auto; font-size: 15px; font-weight: 700; color: #0d1220; background: #f5a623; padding: 6px 12px; border-radius: 6px; }
+.seedchip.big { font-size: 48px; padding: 10px 22px; border-radius: 10px; letter-spacing: 1px; }
+.tabs { display: flex; gap: 6px; padding: 8px 18px 0; }
+.tabs button { background: #1c2540; color: #c6d2e8; border: 1px solid #2c3a5e; border-bottom: none; border-radius: 8px 8px 0 0; padding: 9px 16px; font-size: 15px; font-weight: 700; cursor: pointer; }
+.tabs button.active { background: #f5a623; color: #0d1220; border-color: #f5a623; }
+main { padding: 12px 18px 8px; min-height: 300px; }
+.foot { padding: 6px 18px 10px; font-size: 12px; color: #8fa1c0; display: flex; justify-content: space-between; gap: 12px; }
+.panel { background: #161e33; border: 1px solid #2c3a5e; border-radius: 10px; padding: 12px 14px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid3 { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 12px; }
+h2 { margin: 0 0 8px; font-size: 20px; color: #fff; }
+h3 { margin: 0 0 6px; font-size: 15px; color: #f5a623; text-transform: uppercase; letter-spacing: 1px; }
+.muted { color: #9fb0cc; font-size: 13px; }
+.big { font-size: 22px; font-weight: 800; }
+.score { font-size: 40px; font-weight: 900; line-height: 1; }
+.botname { font-size: 20px; font-weight: 800; }
+.capbar { height: 12px; background: #0a0e1a; border-radius: 6px; overflow: hidden; margin: 6px 0 2px; }
+.capbar i { display: block; height: 100%; background: linear-gradient(90deg, #37c978, #a8e063); }
+.capbar.low i { background: linear-gradient(90deg, #e05252, #f5a623); }
+.winner { color: #37c978; font-weight: 900; }
+.loser { color: #8fa1c0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 5px 8px; text-align: left; border-bottom: 1px solid #263252; }
+th { color: #f5a623; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; }
+tr.now td { background: #2a2113; font-weight: 700; }
+tr.changed td { background: #3a2a10; }
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.controls { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+.controls select, .controls input[type=number], .controls input[type=text] { background: #0a0e1a; color: #fff; border: 1px solid #2c3a5e; border-radius: 6px; padding: 8px 10px; font-size: 15px; }
+button.btn { background: #f5a623; color: #0d1220; border: none; border-radius: 6px; padding: 9px 16px; font-size: 15px; font-weight: 800; cursor: pointer; }
+button.btn.ghost { background: #1c2540; color: #c6d2e8; border: 1px solid #2c3a5e; }
+button.btn:disabled { opacity: .45; cursor: default; }
+.ordercard { text-align: center; }
+.ordercard .size { font-size: 46px; font-weight: 900; line-height: 1; }
+.ordercard .ceil { font-size: 16px; color: #9fb0cc; }
+.bidline { font-size: 17px; margin: 4px 0; }
+.why { font-size: 15px; background: #0a0e1a; border-left: 4px solid #f5a623; padding: 8px 10px; border-radius: 0 6px 6px 0; margin-top: 8px; }
+.hashline { font-size: 48px; font-weight: 900; color: #f5a623; letter-spacing: 1px; line-height: 1.1; }
+.hashline small { font-size: 22px; color: #e8ecf4; }
+textarea { width: 100%; min-height: 110px; background: #0a0e1a; color: #c6f5c6; border: 1px solid #2c3a5e; border-radius: 6px; padding: 8px; font: 12px/1.4 monospace; }
+pre.code { background: #0a0e1a; border: 1px solid #2c3a5e; border-radius: 6px; padding: 10px; font: 13px/1.5 monospace; color: #c6f5c6; overflow: auto; margin: 6px 0; }
+.badge { display: inline-block; background: #37c978; color: #06210f; font-weight: 800; font-size: 12px; padding: 2px 8px; border-radius: 20px; }
+.badge.draw { background: #9fb0cc; color: #0d1220; }
+.badge.lose { background: #e05252; color: #fff; }
+.scroll { max-height: 190px; overflow: auto; }
+/* Screenshot mode (?shot=...): compact layout, footer off, and the seed + log
+ * hash in large type so they stay readable when the cover is shrunk. */
+body.shot .foot { display: none; }
+body.shot main { padding-top: 6px; }
+body.shot .seedchip { font-size: 40px; padding: 8px 18px; }
+body.shot .scroll { max-height: 120px; }
+body.shot .topbar { padding: 6px 18px 4px; }

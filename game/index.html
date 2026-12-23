@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — replayable duel arena for autonomous bots</title>
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">🤖 BOT<span>ARENA</span></div>
+  <div class="tagline">Replayable duels for autonomous bidding bots</div>
+  <div class="seedchip" id="seedChip">SEED 20261228 · LOG #········</div>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-view="arena" class="active">🏟 Arena · Live Duel</button>
+  <button data-view="replay">⏪ Replay</button>
+  <button data-view="leaderboard">🏆 Leaderboard</button>
+  <button data-view="versions">⚖ Version Compare</button>
+  <button data-view="developer">🛠 Developer</button>
+</nav>
+<main id="view"></main>
+<footer class="foot">
+  <span>Rules: 30 orders · 24 capacity per bot per playing · cost 3 pts / unit · lowest valid bid wins · <b>tie → Seat A wins</b> (fixed) · no valid bid → nobody · two playings, seats swapped · higher total wins, equal = draw.</span>
+  <span id="footHash"></span>
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
